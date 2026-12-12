@@ -1,0 +1,23 @@
+{
+  "checkpoint": "ViT_B_16_Weights.IMAGENET1K_V1",
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130",
+  "images": [
+    "astronaut",
+    "coffee",
+    "chelsea",
+    "rocket",
+    "camera",
+    "coins",
+    "horse",
+    "moon",
+    "page",
+    "text"
+  ],
+  "patches_per_filter": 1960,
+  "ratio": 0.1,
+  "norm_cutoff": 0.007388681173324585,
+  "sd_cutoff": 0.007072540695277088,
+  "candidates": []
+}
