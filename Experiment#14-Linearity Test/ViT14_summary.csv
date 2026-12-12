@@ -1,0 +1,5 @@
+factor,test,max_abs_error,mean_abs_error,outside_tolerance,matches
+10.0,"Normalized input, bias removed",1.4921397450962104e-13,2.417330656169362e-15,0,True
+10.0,"Control, bias retained",1.697510942816738,0.15639169448358814,150528,False
+10.0,"RGB, no clipping",1.5276668818842154e-13,3.4822804273667363e-15,0,True
+10.0,"RGB, clipped",42.565955031425744,1.4731827462341485,144384,False
