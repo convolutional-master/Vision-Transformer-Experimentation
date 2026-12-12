@@ -1,0 +1,10 @@
+{
+  "checkpoint": "ViT_B_16_Weights.IMAGENET1K_V1",
+  "device": "cuda",
+  "threshold": 0.95,
+  "positive_pairs": 0,
+  "opposite_pairs": 0,
+  "exact_pairs": 0,
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130"
+}
