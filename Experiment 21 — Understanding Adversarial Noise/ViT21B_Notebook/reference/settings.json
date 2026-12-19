@@ -1,0 +1,25 @@
+{
+  "steps": [
+    0.0,
+    0.0625,
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "methods": [
+    "FGSM",
+    "Random sign",
+    "Gaussian"
+  ],
+  "seed": 2000,
+  "device": "cpu",
+  "weights": "ViT_B_16_Weights.IMAGENET1K_V1",
+  "batch": 8,
+  "torch": "2.16.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "numpy": "2.3.5"
+}
